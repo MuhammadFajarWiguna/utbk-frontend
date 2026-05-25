@@ -1,0 +1,6 @@
+{
+  "name": "Workspace Dashboard Desk",
+  "description": "A professional desktop workspace with interactive dashboard analytics, task manager boards, split-view documentation editors, and live system log streams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

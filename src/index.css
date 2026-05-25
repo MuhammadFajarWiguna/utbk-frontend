@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #080d19;
+  color: #f1f5f9;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom transitions and glassmorphism styles */
+.glass-panel {
+  background: rgba(13, 20, 38, 0.75);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(14, 165, 233, 0.15);
+}
+
+.glass-panel-hover:hover {
+  border-color: rgba(13, 245, 211, 0.35);
+  box-shadow: 0 0 20px rgba(13, 245, 211, 0.05);
+}
+
+.cyber-glow-cyan {
+  text-shadow: 0 0 10px rgba(13, 245, 211, 0.5);
+}
+
+.cyber-border-cyan {
+  border-color: rgba(13, 245, 211, 0.3);
+}
+
+/* Animations */
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+.glow-glow {
+  animation: pulseGlow 3s infinite;
+}
+
+/* Scrollbar formatting */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080d19;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(14, 165, 233, 0.3);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(13, 245, 211, 0.6);
+}
